@@ -21,14 +21,7 @@ int main() {
     vector<string> friends = {
         "George Wanis",
         "Beshoy Zaki",
-        "Manuel Gamal",
-        "Kero elkess",
-        "David",
-        "Youssef Kamel",
-        "Micheal Ehab",
-        "Kero nady",
-        "Mina Moheb",
-        "Mina Hany"
+        "Manuel Gamal"
     };
     int n = friends.size();
     for (int exclude_index = 0; exclude_index < n; exclude_index++){ // Exclude each friend once
@@ -42,3 +35,4 @@ int main() {
     }
     return 0;
 }
+
